@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技能包｜专业坐标 · 生涯航线</title>
+<meta name="description" content="两个可下载的 AI 技能包：把专业接进十五五并产出 Word 调研报告；引导填写后生成 14 页生涯规划 PPT。含样例文件与安装说明。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark">SFL</span>
+      <span class="brand-text">社会实践 · 数智团务</span>
+    </a>
+    <nav class="nav">
+      <a href="/">概览</a>
+      <a href="/program">整体报告</a>
+      <a href="/skill" aria-current="page">技能包</a>
+      <a href="/career">战略解读</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero-page">
+    <div class="container">
+      <p class="eyebrow">Skills · 可下载</p>
+      <h1>两个技能包，装进你的 AI 助手就能用</h1>
+      <p class="lead">项目做完之后，我们最想留下的不是报告，是<strong>别人能接着用的东西</strong>。这两个技能把「专业怎么对接十五五」和「生涯规划怎么讲成一场团课」变成了可执行的文件生成器：下载、解压、放进 skills 目录，然后说一句话。</p>
+    </div>
+  </section>
+
+  <div class="container">
+
+    <!-- ============ 两个包 ============ -->
+    <section class="section" style="padding-bottom:34px">
+      <div class="dl">
+        <div>
+          <div class="sub">SKILL 01 · 专业方向 · 输出 Word</div>
+          <h2>专业坐标</h2>
+          <p>输入专业、年级、目标方向，输出一份 6—8 页的调研报告：你的专业在「十五五」产业布局里的位置、3—4 个可落脚方向、六项能力差距、三年路径、风险与备选。带封面、带三线表、能直接打印。</p>
+          <div class="facts">
+            <span><b>输入</b>：5 个问题（专业 / 学历 / 方向 / 经历 / 最纠结的一件事）</span>
+            <span><b>输出</b>：<code>.docx</code>，七节固定结构，约 2500—3800 字</span>
+            <span><b>依赖</b>：无。只用 Python 标准库，不需要 pip、不需要 Word</span>
+          </div>
+          <div class="tagrow"><span class="tag">政策原文引用</span><span class="tag">三线表排班</span><span class="tag">不编数据</span><span class="tag">v1.0</span></div>
+        </div>
+        <div class="dl-side">
+          <a class="btn btn-primary" href="../assets/files/major-compass-v1.0.zip" download>下载 zip（41 KB）</a>
+          <a class="btn btn-ghost btn-sm" href="../assets/files/样例-专业坐标-汉语言文学.docx" download>看样例 .docx</a>
+          <div class="dl-size">major-compass-v1.0.zip</div>
+        </div>
+      </div>
+
+      <div class="dl">
+        <div>
+          <div class="sub">SKILL 02 · 生涯规划 · 输出 PPT</div>
+          <h2>生涯航线</h2>
+          <p>先问 8 个问题，再生成 14 页 16:9 的 PPT：你的画像、十五五坐标、产业三段式、你在产业链的哪一格、三个候选岗位、能力差距、<strong>社会实践给了什么证据</strong>、三年路线图、这学期五件事、风险与 Plan B。</p>
+          <div class="facts">
+            <span><b>输入</b>：8 个问题，可只用化名；缺的信息留占位，不编造</span>
+            <span><b>输出</b>：<code>.pptx</code>，14 页，四套版式，文字超长自动缩放</span>
+            <span><b>依赖</b>：<code>pip install python-pptx</code>（装不上可用样例改字）</span>
+          </div>
+          <div class="tagrow"><span class="tag">引导式填写</span><span class="tag">结合社会实践</span><span class="tag">20 分钟讲完</span><span class="tag">v1.0</span></div>
+        </div>
+        <div class="dl-side">
+          <a class="btn btn-primary" href="../assets/files/career-route-v1.0.zip" download>下载 zip（80 KB）</a>
+          <a class="btn btn-ghost btn-sm" href="../assets/files/样例-生涯航线-英语笔译.pptx" download>看样例 .pptx</a>
+          <div class="dl-size">career-route-v1.0.zip</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 怎么装 ============ -->
+    <section class="section">
+      <div class="panel narrow">
+        <h2 class="section-title">三步装好</h2>
+        <p class="section-sub">「技能」就是一份带说明书的提示词包 + 几个脚本。AI 助手读到 <code>SKILL.md</code>，就知道什么时候该用它、按什么流程做。</p>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-no">第一步</div>
+            <div>
+              <h3>下载并解压</h3>
+              <p>解压后应得到完整文件夹 <code>major-compass/</code> 或 <code>career-route/</code>，里面有 SKILL.md、references/、scripts/、examples/。<strong>不要只把 SKILL.md 单独拎出来</strong>，脚本和知识库是配套的。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-no">第二步</div>
+            <div>
+              <h3>放进 skills 目录</h3>
+              <p>WorkBuddy 放 <code>~/.workbuddy/skills/</code>；Claude Code 放 <code>~/.claude/skills/</code>；其他支持 SKILL.md 的客户端放进它自己的 skills 目录。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-no">第三步</div>
+            <div>
+              <h3>说一句话触发</h3>
+              <p>「帮我做一份专业调研报告，我是汉语言文学研一，想走国际传播」或「帮我做一份生涯规划 PPT，讲给团支部听」。助手会先问你几个问题，再生成文件。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:28px">
+          <div class="ct">没有 AI 助手也能用</div>
+          <p>两个包里的 <code>scripts/</code> 都是独立脚本。把 <code>examples/</code> 里的 JSON 复制一份，改成自己的内容，然后：</p>
+          <ul class="small">
+            <li><code>python3 scripts/build_docx.py 你的.json 报告.docx</code></li>
+            <li><code>python3 scripts/build_ppt.py 你的.json 课件.pptx</code></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 包里有什么 ============ -->
+    <section class="section">
+      <h2 class="section-title">包里到底装了什么</h2>
+      <p class="section-sub">不黑箱：每个文件都能打开看，改得动。</p>
+
+      <table class="tbl">
+        <caption>表 1　两个技能包的文件构成</caption>
+        <thead><tr><th style="width:170px">文件</th><th style="width:34%">专业坐标</th><th>生涯航线</th></tr></thead>
+        <tbody>
+          <tr><td><code>SKILL.md</code></td><td>触发条件、5 问流程、内容 JSON 规格、常见坑</td><td>8 问流程、14 页结构、字数上限、边界</td></tr>
+          <tr><td><code>references/十五五战略图谱.md</code></td><td>政策原文、产业三段、卡脖子清单、文化与传播条文</td><td>同左（两包各自独立，便于单独分发）</td></tr>
+          <tr><td><code>references/</code> 其余</td><td>专业映射库（12 门类）、报告结构模板</td><td>引导问卷、PPT 结构模板（含讲稿建议）</td></tr>
+          <tr><td><code>scripts/</code></td><td>build_docx.py（标准库手写 OOXML）</td><td>build_ppt.py（python-pptx）</td></tr>
+          <tr><td><code>examples/</code></td><td>样例 JSON + 样例 docx</td><td>样例 JSON + 样例 pptx</td></tr>
+        </tbody>
+      </table>
+
+      <h3>两个共同的设计选择</h3>
+      <ul>
+        <li><strong>结构固定，内容自由。</strong>报告固定七节、PPT 固定 14 页，是为了让不同人产出的东西可比、可讨论；内容全部因专业与经历而异。</li>
+        <li><strong>宁可写"不确定"。</strong>查不到的数据写"未获取到公开数据"，缺的经历写"待补充"。一份诚实的小报告，比一份漂亮但编造的报告有用。</li>
+      </ul>
+    </section>
+
+    <!-- ============ 边界 ============ -->
+    <section class="section">
+      <div class="panel narrow">
+        <h2 class="section-title">它们不做什么</h2>
+        <div class="duo">
+          <div>
+            <div class="duo-head">不承诺</div>
+            <ul>
+              <li>不承诺就业结果，不写"包就业""必进大厂"</li>
+              <li>不预测薪资与录取率</li>
+              <li>不替你做决定，只把选项排好</li>
+            </ul>
+          </div>
+          <div>
+            <div class="duo-head">不编造</div>
+            <ul>
+              <li>不虚构你的经历、奖项、成绩</li>
+              <li>不编百分比与人数</li>
+              <li>政策数字只引公开文件，且标出处</li>
+            </ul>
+          </div>
+        </div>
+        <p class="small muted" style="margin-top:18px">两个包均以教学与团务使用为目的开放。引用政策原文请标注出处；二次分发请保留包内的 README。</p>
+      </div>
+    </section>
+
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p><strong>将小我融入大我：数智赋能下面向生涯规划的高校基层团务思政新路径探索</strong></p>
+      <p>复旦大学外国语言文学学院 · 2026 年秋季日常化社会实践 · 项目编号 S20261919<br>负责人：林晨｜指导教师：韩冰仪｜团队 6 人</p>
+    </div>
+    <div>
+      <p><strong>相关页面</strong></p>
+      <div class="footer-links small">
+        <a href="/program">整体报告</a>
+        <a href="/skill">技能包</a>
+        <a href="/career">战略解读</a>
+      </div>
+      <p class="small">纯静态·不采集·无第三方脚本</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
